@@ -8,14 +8,11 @@ int main()
 
     file << "HelloWorld";
 
-    // Move write pointer (seekp) to 5th position
     file.seekp(5, ios::beg);
     file << "_CPP";
 
-    // Show current put pointer position
     cout << "Write Pointer (tellp): " << file.tellp() << endl;
 
-    // Move get pointer (seekg) to beginning
     file.seekg(0, ios::beg);
 
     char ch;

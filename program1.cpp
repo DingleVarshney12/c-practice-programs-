@@ -32,7 +32,7 @@ public:
 };
 int main()
 {
-    Student s1("2400050060038", "Dingle Varshney", "MCA(Int),", "3rd", "9456002739");
+    Student s1("2400050060038", "Dingle Varshney", "MCA(Int),", "3rd", "9456xx2739");
     s1.display();
     return 0;
 }
